@@ -1,0 +1,1 @@
+This page aims to document HIRT classes and methods to be used in other contexts than HISS own max packages.
